@@ -1,0 +1,4 @@
+
+name,company,niche,linkedin_url,website,email,source,audit,score,pain_point,status
+Rahul Sharma,Pixel Studio,Design Agency,https://linkedin.com/in/rahul,https://pixelstudio.example,rahul@example.com,Manual,Slow website,85,Outdated website,New
+Amit Verma,Urban Cafe,Restaurant,,https://urbancafe.example,amit@example.com,Manual,Missing mobile optimization,72,Poor mobile experience,New
